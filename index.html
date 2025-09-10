@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Leaderboard Axie Infinity Top 2010</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Leaderboard Axie Infinity Top 2010</h1>
+    <div id="info">
+      <p>Mostrando los mejores 2010 jugadores de Axie Infinity.</p>
+      <button onclick="getLeaderboard()">Actualizar</button>
+    </div>
+    <div id="loading">Cargando leaderboard...</div>
+    <div id="error" style="display:none;color:red;"></div>
+    <table id="leaderboard" style="display:none;">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Jugador</th>
+          <th>MMR</th>
+          <th>Avatar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Los datos se llenan aquí -->
+      </tbody>
+    </table>
+    <footer>
+      <p>Hecho por <a href="https://github.com/gmaerserker/axie-leaderboard" target="_blank">@gmaerserker</a></p>
+    </footer>
+  </div>
+  <script src="leaderboard.js"></script>
+</body>
+</html>
